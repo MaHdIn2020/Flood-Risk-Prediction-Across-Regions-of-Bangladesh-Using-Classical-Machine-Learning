@@ -315,22 +315,26 @@ Rather than a single monolithic script, the research pipeline is organized into 
 | :--- | :--- |
 | **Tanjip Surait Mahdin** | Problem formulation (RQ1–RQ6); end-to-end LORO/LOSO architecture & `>=30`-positive reliability rule; `Random → LOSO → LORO` leakage ladder; $t$/Wilcoxon tests & 5,000-draw division-cluster/year-block bootstraps; oracle optimism null, Saerens EM prior-shift analysis & `Dhaka`/`Srimangal` anomaly sensitivity; `TreeExplainer` SHAP analysis; primary thesis writing & synthesis (Abstract, Ch. 1, 3, 4, 5). |
 | **Md. Akhlakur Rahman Zowarder** | Data cleaning (`NaN → 0` fix) & 33-station-to-8-division BMD mapping; cyclic seasonal features & collinearity audit; 4-classifier suite, `RandomizedSearchCV` & nested `GroupKFold` tuning control; 10-seed random baseline, reference predictors (`Majority`, `MonthClimatology`, `StationMonthClimatology`, `Persistence`), coordinate ablation & temporal/space-time block (`2000` cutoff); Ch. 3–4 drafting & modular pipeline engineering. |
-| **Iftikar Rahaman** | Systematic literature review & prior-work positioning (Ch. 2); coastal-vs-inland hypothesis evaluation (with/without Dhaka); regional flood-prevalence & prevalence-controlled gap checks; table & figure validation. |
-| **Md. Shariyar Akbar** | Threshold-free/prevalence-robust metrics (PR-AUC, normalized PR-AUC, MCC, Brier skill, 10-bin ECE); reliability curve diagnostics (`raw shifted` vs. `OOF Platt`) & `OOFThr` evaluation; weather-only adversarial validation (`StratifiedGroupKFold` by station, KS & Wasserstein distances). |
-| **Hridoy Das** | Event-level & temporal-persistence label-structure audit (`64.3%` regional co-occurrence, `75.1%` agreement); per-station label–rainfall consistency screening (`RainAUC`) & F1 gap ranking; reproducibility packaging, bibliography curation & thesis formatting. |
+| **Iftikar Rahaman** | Systematic literature synthesis across 25 Bangladesh flood-ML, ungauged-basin hydrology, and spatial-CV studies (Ch. 2 comparative tables, methodology taxonomy & research gap framing); designed and executed the coastal-vs-inland regionalization hypothesis tests (with and without Dhaka exclusions); led regional flood-rate divergence and Spearman prevalence-controlled gap analyses (`F1`, `PR_AUC_norm`, `ROC-AUC` across matched division subsets and 31 reliable stations); cross-checked model-ranking flips across metrics, assisted with regional SHAP interpretation, and co-authored Ch. 2 & Ch. 4. |
+| **Md. Shariyar Akbar** | Engineered the threshold-free and prevalence-robust evaluation suite (`PR-AUC`, normalized `PR-AUC`, `MCC`, `Brier score`, `Brier skill score`, 10-bin uniform `ECE`); implemented inner `GroupKFold` Platt scaling, `OOFThr`, and `Val-tuned` vs. `Oracle` threshold experiments; designed the 5-bin uniform reliability curves and probability-distribution histograms (`raw shifted` vs. `OOF Platt`); led weather-only adversarial validation (`HistGradientBoostingClassifier` with `StratifiedGroupKFold` by station) and per-division Kolmogorov–Smirnov & standardized Wasserstein shift diagnostics; co-authored Ch. 3 & Ch. 4 calibration and shift sections. |
+| **Hridoy Das** | Dataset integrity and event-level label-structure auditing across 792 year-months (`64.3%` multi-station co-occurrence, `75.1%` within-division agreement, `0.526` vs. `0.119` 1-month persistence); per-station label–rainfall consistency screening (`RainAUC` & median rainfall across all 33 BMD stations) and per-station LORO F1 gap ranking; reproducibility packaging (seed `42`, CSV/JSON artifact schema, environment specs), LaTeX bibliography curation, limitations audit, and manuscript proofreading. |
 
 ### CRediT Contribution Matrix
 
 | Research Activity | Tanjip S. Mahdin | Md. Akhlakur R. Zowarder | Iftikar Rahaman | Md. Shariyar Akbar | Hridoy Das |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Conceptualization & Research Questions** | **Lead** | Supporting | Supporting | — | — |
+| **Conceptualization & Research Questions** | **Lead** | Supporting | Supporting | Supporting | — |
 | **Data Curation & BMD Division Mapping** | Supporting | **Lead** | — | — | Supporting |
-| **Core Modeling, Tuning & Ablation Pipelines** | Supporting | **Lead** | — | Supporting | — |
-| **LORO/LOSO, Leakage Ladder & Cluster Stats** | **Lead** | Supporting | — | Supporting | — |
-| **Calibration, PR/Brier & Covariate Shift** | Supporting | — | — | **Lead** | — |
-| **Literature Review & Coastal/Prevalence Analysis** | Supporting | — | **Lead** | — | — |
+| **Core Modeling & Reference Baselines** | Supporting | **Lead** | Supporting | Supporting | — |
+| **Coordinate Ablation & Space-Time Block** | Supporting | **Lead** | — | Supporting | — |
+| **LORO/LOSO, Leakage Ladder & Cluster Stats** | **Lead** | Supporting | Supporting | Supporting | Supporting |
+| **Oracle Optimism Null & Anomaly Sensitivity** | **Lead** | Supporting | — | Supporting | Supporting |
+| **Literature Review & Gap Positioning** | Supporting | — | **Lead** | — | Supporting |
+| **Coastal Hypothesis & Prevalence Controls** | Supporting | — | **Lead** | — | — |
+| **Calibration, PR/Brier & Reliability Curves** | Supporting | — | — | **Lead** | Supporting |
+| **Adversarial & Covariate-Shift Validation** | Supporting | — | Supporting | **Lead** | — |
 | **Label-Structure Audit & Reproducibility** | Supporting | Supporting | — | — | **Lead** |
-| **SHAP Interpretability & Visualizations** | **Lead** | Supporting | Supporting | Supporting | — |
+| **SHAP Interpretability & Visualizations** | **Lead** | Supporting | Supporting | Supporting | Supporting |
 | **Manuscript Drafting & Synthesis** | **Lead** | **Co-Lead** | Supporting | Supporting | Supporting |
 
 ---

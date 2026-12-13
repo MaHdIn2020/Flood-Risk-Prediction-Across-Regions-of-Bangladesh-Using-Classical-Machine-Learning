@@ -1,0 +1,5 @@
+Model,Inland_F1,Coastal_F1,Coastal_minus_Inland
+LightGBM,0.8473,0.8544,0.0071
+LogisticRegression,0.7554,0.7389,-0.0165
+RandomForest,0.7708,0.8732,0.1023
+XGBoost,0.7862,0.8519,0.0657

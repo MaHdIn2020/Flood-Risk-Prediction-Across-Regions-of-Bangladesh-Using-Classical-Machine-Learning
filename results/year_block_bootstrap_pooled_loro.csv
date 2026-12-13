@@ -1,0 +1,5 @@
+Model,Pooled_LORO_F1,Year_block_lo,Year_block_hi
+LightGBM,0.8595,0.8512,0.8674
+LogisticRegression,0.7537,0.7420,0.7640
+RandomForest,0.8531,0.8438,0.8619
+XGBoost,0.8249,0.8152,0.8345

@@ -1,0 +1,21 @@
+{
+  "LogisticRegression": {
+    "C": 100
+  },
+  "RandomForest": {
+    "n_estimators": 200,
+    "min_samples_leaf": 2,
+    "max_depth": 16
+  },
+  "XGBoost": {
+    "subsample": 0.85,
+    "n_estimators": 300,
+    "max_depth": 8,
+    "learning_rate": 0.05
+  },
+  "LightGBM": {
+    "num_leaves": 63,
+    "n_estimators": 200,
+    "learning_rate": 0.05
+  }
+}

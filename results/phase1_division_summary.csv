@@ -1,0 +1,9 @@
+Division,Stations,Rows,Flood_rows,Flood_rate,Coastal
+Barisal,4,2328,569,0.2444,True
+Chittagong,13,7428,1953,0.2629,True
+Dhaka,4,2292,189,0.0825,False
+Khulna,4,2676,312,0.1166,True
+Mymensingh,1,792,123,0.1553,False
+Rajshahi,3,2028,302,0.1489,False
+Rangpur,2,1512,407,0.2692,False
+Sylhet,2,1488,277,0.1862,False

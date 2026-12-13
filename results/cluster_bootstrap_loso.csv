@@ -1,0 +1,5 @@
+Level,Model,N_stations,N_div,F1_mean,Naive_lo,Naive_hi,Cluster_lo,Cluster_hi,Width_ratio,Gap_mean,Gap_lo_cluster,Gap_hi_cluster
+LOSO,LightGBM,31,8,0.8593,0.8143,0.8984,0.7744,0.9089,1.6001,0.0801,0.0305,0.1650
+LOSO,LogisticRegression,31,8,0.7895,0.7296,0.8449,0.6813,0.8591,1.5416,0.0447,-0.0249,0.1529
+LOSO,RandomForest,31,8,0.8510,0.7983,0.8961,0.7487,0.9039,1.5857,0.0824,0.0295,0.1847
+LOSO,XGBoost,31,8,0.8359,0.7761,0.8856,0.7220,0.9002,1.6273,0.1053,0.0410,0.2192

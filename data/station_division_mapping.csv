@@ -1,0 +1,34 @@
+Station,Division,Coastal,Rows,Flood_Rows,Flood_Rate
+Barisal,Barisal,True,780,235,0.3013
+Bhola,Barisal,True,576,104,0.1806
+Khepupara,Barisal,True,480,114,0.2375
+Patuakhali,Barisal,True,492,116,0.2358
+Chandpur,Chittagong,True,600,130,0.2167
+Chittagong (City-Ambagan),Chittagong,True,48,15,0.3125
+Chittagong (IAP-Patenga),Chittagong,True,780,201,0.2577
+Comilla,Chittagong,True,792,146,0.1843
+Cox's Bazar,Chittagong,True,792,236,0.2980
+Feni,Chittagong,True,492,140,0.2846
+Hatiya,Chittagong,True,576,185,0.3212
+Kutubdia,Chittagong,True,444,114,0.2568
+Maijdee Court,Chittagong,True,756,233,0.3082
+Rangamati,Chittagong,True,684,138,0.2018
+Sandwip,Chittagong,True,576,173,0.3003
+Sitakunda,Chittagong,True,444,104,0.2342
+Teknaf,Chittagong,True,444,138,0.3108
+Dhaka,Dhaka,False,732,10,0.0137
+Faridpur,Dhaka,False,792,87,0.1098
+Madaripur,Dhaka,False,444,58,0.1306
+Tangail,Dhaka,False,324,34,0.1049
+Jessore,Khulna,True,792,67,0.0846
+Khulna,Khulna,True,792,93,0.1174
+Mongla,Khulna,True,300,61,0.2033
+Satkhira,Khulna,True,792,91,0.1149
+Mymensingh,Mymensingh,False,792,123,0.1553
+Bogra,Rajshahi,False,792,107,0.1351
+Ishurdi,Rajshahi,False,636,45,0.0708
+Rajshahi,Rajshahi,False,600,150,0.2500
+Dinajpur,Rangpur,False,792,311,0.3927
+Rangpur,Rangpur,False,720,96,0.1333
+Srimangal,Sylhet,False,792,35,0.0442
+Sylhet,Sylhet,False,696,242,0.3477

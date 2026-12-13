@@ -1,0 +1,7 @@
+Protocol,Method,Accuracy,Precision,Recall,F1,ROC_AUC
+LORO,Majority,0.8168,0.0000,0.0000,0.0000,0.5000
+LORO,MonthClimatology,0.7935,0.4714,0.8337,0.5782,0.8859
+LORO,Persistence,0.8153,0.4459,0.4459,0.4459,0.6655
+Random 80/20,Majority,0.7990,0.0000,0.0000,0.0000,0.5000
+Random 80/20,MonthClimatology,0.8143,0.5232,0.8610,0.6508,0.8964
+Random 80/20,Persistence,0.8085,0.5234,0.5271,0.5252,0.7032
